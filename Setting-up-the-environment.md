@@ -52,3 +52,12 @@ The Component Recommender for Archi (`com.archimatetool.recommender.contribution
 To demonstrate connection to an external system, a [word2vec recommender](https://github.com/sashikanthr/archi-component-recommender) is implemented in PyFlask. 
 
 A list of sample Archi models can be found [here](https://github.com/borkdominik/CM2KG/tree/main/Experiments/EMF/Archi/ManyModels/repo-github-archimate/models).
+
+## Running the JUnit Tests
+
+- Add the recommender plugins as dependencies to `com.archimatetool.tests`
+- Add the below entry in `AllTests.java` in the appropriate line 
+
+```
+suite.addTest(getTest("com.archimatetool.recommender.contribution.AllTests"));
+```
