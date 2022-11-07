@@ -1,6 +1,6 @@
 This repository contains a list of plugins to implement a recommender framework for [Archi](https://github.com/archimatetool/archi). A high level architecture of Archi and our plugin is shown in the picture below.
 
-![Plugin Architecture](https://github.com/sashikanthr/archi-recommender/blob/master/images/Plugin-Architecture.svg)
+![Plugin Architecture](https://github.com/sashikanthr/archi-recommender/blob/master/images/Plugin-Architecture.svg | width=100)
 
 `com.archimatetool.recommender.model` - A model plugin that contains only abstract classes/interfaces
 
